@@ -22,8 +22,8 @@
   </div>
 
   <div>
-    <%= form.label :poketype, style: "display: block" %>
-    <%= form.text_field :poketype %>
+    <%= form.label :type_id, "Type", style: "display: block" %>
+    <%= form.collection_select :type_id, Type.all, :id, :name %>
   </div>
 
   <div>
@@ -31,6 +31,12 @@
     <%= form.textarea :description %>
   </div>
 
+  <div>      
+    <%= form.label :avatar %>
+    <%= form.file_field :avatar %>
+  </div>
+
+  
   <div>
     <%= form.submit %>
   </div>

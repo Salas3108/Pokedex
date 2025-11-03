@@ -11,8 +11,18 @@
 
   <div>
     <strong>Poketype:</strong>
-    <%= pokemon.poketype %>
+    <%= pokemon.type.name %>
   </div>
+
+  <div>
+    <strong>Avatar:</strong>
+    <% if pokemon.avatar.attached? %>
+      <%= image_tag pokemon.avatar, style: "width:150px; height:150px;" %>
+    <% else %>
+      No avatar uploaded
+    <% end %>
+  </div>
+
 
   <div>
     <strong>Description:</strong>
